@@ -1,0 +1,7 @@
+{
+  "appName": "SecureChat Pro",
+  "version": "4.2.0",
+  "platform": "iOS",
+  "bundleId": "com.tidesign.securechat",
+  "notes": "Critical security patch for CVE-2026-0417 and performance improvements for large group chats."
+}

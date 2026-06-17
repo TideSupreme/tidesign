@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>TideSign — Pitch Deck</title>
+  <style>
+    body { margin:0; font-family: system-ui, -apple-system, sans-serif; background:#0F172A; color:#fff; }
+    .slide { width:1280px; height:720px; padding:60px 80px; box-sizing:border-box; position:relative; }
+    .slide h1 { font-size:48px; margin:0 0 20px; }
+    .slide p { font-size:22px; line-height:1.4; max-width:900px; }
+    .accent { color:#3B82F6; }
+    .logo { display:flex; align-items:center; gap:16px; }
+    .logo-box { width:56px;height:56px;background:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#0F172A;font-size:28px;font-weight:700; }
+    .card { background:rgba(255,255,255,0.08); border-radius:16px; padding:32px; margin-top:32px; }
+    .nav { position:absolute; bottom:40px; right:80px; font-size:14px; opacity:0.6; }
+  </style>
+</head>
+<body>
+  <!-- Slide 1: Title -->
+  <div class="slide" style="display:flex;align-items:center;justify-content:center;text-align:center;">
+    <div>
+      <div class="logo" style="justify-content:center;margin-bottom:32px;">
+        <div class="logo-box">TS</div>
+        <div style="font-size:42px;font-weight:700;">TideSign</div>
+      </div>
+      <h1>Sign the future.<br>Hold nothing.</h1>
+      <p style="font-size:26px;margin-top:24px;opacity:0.8;">The only signing authority that produces valid signatures<br>without ever possessing a usable private key.</p>
+    </div>
+    <div class="nav">1 / 6</div>
+  </div>
+
+  <!-- Slide 2: Problem -->
+  <div class="slide">
+    <div style="max-width:820px;">
+      <h1>The God Key Problem</h1>
+      <p>Apple, Google, Microsoft and every platform vendor hold a handful of private signing keys. When one leaks — CCleaner 2017, repeated extension hijackings — malicious code is instantly trusted on billions of devices.</p>
+      <div class="card">
+        <strong>Why it happens:</strong> The store must possess the key to sign. Therefore the key becomes the single point of failure and the single point of abuse.
+      </div>
+    </div>
+    <div class="nav">2 / 6</div>
+  </div>
+
+  <!-- Slide 3: Solution -->
+  <div class="slide">
+    <h1>We Built TideSign</h1>
+    <p>A decentralized signing authority where developers submit, officers approve under policy, and signatures are issued — yet <span class="accent">no party ever holds a usable private key</span>.</p>
+    <div style="display:flex;gap:24px;margin-top:40px;">
+      <div class="card" style="flex:1;">Submit encrypted<br><span style="font-size:14px;opacity:0.6;">Payload sealed client-side via Tide doEncrypt</span></div>
+      <div class="card" style="flex:1;">Quorum approval<br><span style="font-size:14px;opacity:0.6;">Tide IAM policy + Doken delegation</span></div>
+      <div class="card" style="flex:1;">Verifiable signatures<br><span style="font-size:14px;opacity:0.6;">Forseti contracts enforce rules in token</span></div>
+    </div>
+    <div class="nav">3 / 6</div>
+  </div>
+
+  <!-- Slide 4: Why TideCloak -->
+  <div class="slide">
+    <h1>Why Only TideCloak Makes This Possible</h1>
+    <div class="card" style="margin-top:32px;">
+      <p style="font-size:20px;">Remove TideCloak and you are back to the old world: someone, somewhere, must hold the god-mode key.</p>
+      <ul style="font-size:19px;line-height:1.7;margin-top:24px;">
+        <li><strong>doEncrypt under policy</strong> — server physically cannot read submissions until quorum</li>
+        <li><strong>Doken delegation</strong> — hand scoped signing power without handing credentials</li>
+        <li><strong>Forseti contracts</strong> — rules live in the token, clients cannot bypass</li>
+        <li><strong>IGA change-sets</strong> — every privilege change is cryptographically provable</li>
+      </ul>
+    </div>
+    <div class="nav">4 / 6</div>
+  </div>
+
+  <!-- Slide 5: App Screenshot 1 -->
+  <div class="slide" style="background:#F8FAFC;color:#0F172A;">
+    <h1 style="color:#0F172A;">Live Product: Submit Flow</h1>
+    <p style="color:#64748B;">Developer submits app → encrypted client-side with Tide → queued for policy review.</p>
+    <div class="card" style="background:white;border:1px solid #E2E8F0;margin-top:40px;height:380px;display:flex;align-items:center;justify-content:center;font-size:18px;color:#94A3B8;">
+      [Runner screenshot: /submit page with filled form and success state]
+    </div>
+    <div class="nav">5 / 6</div>
+  </div>
+
+  <!-- Slide 6: App Screenshot 2 -->
+  <div class="slide" style="background:#F8FAFC;color:#0F172A;">
+    <h1 style="color:#0F172A;">Live Product: Review &amp; Quorum</h1>
+    <p style="color:#64748B;">Officers approve until Tide policy quorum is reached. Signature issued automatically.</p>
+    <div class="card" style="background:white;border:1px solid #E2E8F0;margin-top:40px;height:380px;display:flex;align-items:center;justify-content:center;font-size:18px;color:#94A3B8;">
+      [Runner screenshot: /review page showing approval and success toast]
+    </div>
+    <div class="nav">6 / 6</div>
+  </div>
+</body>
+</html>
